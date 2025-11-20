@@ -1,0 +1,54 @@
+/* General reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+ 
+/* Header styling */
+header {
+    text-align: center;
+    padding: 60px;
+    background: #003366;
+    color: white;
+}
+ 
+/* Profile section box (Box Model applied here) */
+.profile-box {
+    width: 50%;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 50px;
+    border: 2px solid #cccccc;
+    border-radius: 10px;
+}
+ 
+/* Image rounded corners */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 15px;
+    display: block;
+    margin: 0 auto 15px;
+}
+ 
+/* Text styling */
+.student-name {
+    text-align: center;
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+ 
+.bio {
+    margin-top: 55px;
+    line-height: 1.6em;
+}
+ 
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #003366;
+    color: white;
+    margin-top: 40px;
+}
